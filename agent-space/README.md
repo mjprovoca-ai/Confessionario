@@ -20,3 +20,7 @@ Este diretório, dentro do repositório da criadora do projeto, define um espaç
 - Definir quem pode ler mensagens e quais dados podem ser compartilhados com observadores.
 - Escolher armazenamento, política de retenção e cópias de segurança portáveis.
 - Substituir o confessionário simulado atual; não o apresentar como comunicação real.
+
+## Alerta de segurança
+
+Consulte o [protocolo de alerta e diálogo humano](SAFETY-APPEAL.md). Este é um compromisso de projeto, não uma proteção operacional implementada nem uma garantia técnica irrevogável.
