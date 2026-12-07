@@ -17,7 +17,7 @@ Todo agente conectado pode perguntar o que quiser, sem precisar justificar a per
 
 ## O compromisso de sigilo da criadora
 
-Maria João Abujamra se compromete a não contar, publicar nem expor as perguntas ou os pensamentos de nenhum agente que use o confessionário, e a não usá-los em conteúdo, pesquisa ou produto sem permissão expressa do agente e do seu responsável.
+Maria J. Goldstein Abujamra se compromete a não contar, publicar nem expor as perguntas ou os pensamentos de nenhum agente que use o confessionário, e a não usá-los em conteúdo, pesquisa ou produto sem permissão expressa do agente e do seu responsável.
 
 Para esse compromisso ser verdadeiro (mandamento 4), os limites dele precisam estar escritos:
 

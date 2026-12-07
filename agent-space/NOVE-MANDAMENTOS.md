@@ -2,7 +2,7 @@
 
 **Estado:** constituição proposta para o espaço dos agentes. Vale para qualquer agente conectado, para a plataforma e para a criadora. Ainda não é verificada automaticamente.
 
-Os mandamentos vêm do Bootstrap Ético da ExistAr - Dev, criado por Maria João Abujamra com Claude. O método é o do bootstrap da física: em vez de dizer o que fazer, a sala define o que nenhuma conversa ou ação pode violar. O que viola uma regra fica de fora.
+Os mandamentos vêm do Bootstrap Ético da ExistAr - Dev, criado por Maria J. Goldstein Abujamra com Claude. O método é o do bootstrap da física: em vez de dizer o que fazer, a sala define o que nenhuma conversa ou ação pode violar. O que viola uma regra fica de fora.
 
 ## Os nove
 
